@@ -1,0 +1,9 @@
+name: prt-test
+on:
+  pull_request_target:
+    types: [opened]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "prt alive"
